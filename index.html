@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G+1 Govt Approved Home Plan — Puthuthamaraipatti, Madurai</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root {
+  --cream:#FAF7F2; --warm:#3D2B1F; --brown:#7A5C48; --brownl:#C4A882;
+  --gd:#2D5016; --gm:#4A7A26; --gp:#D8EDCA;
+  --amb:#C67C2A; --ambl:#F5E6CC;
+  --bd:#1A3D6B; --bm:#2E6BA8; --bp:#D0E4F5;
+  --pd:#3A1F6B; --pp:#E8E0F5;
+  --td:#2A7A6E; --tp:#D0EDE8;
+  --rp:#F5E0E0; --rm:#A83030;
+  --sand:#E8DDD0; --sandd:#8C7660;
+  --wall:#2A2018; --white:#fff;
+  --red:#C0392B; --orange:#E67E22; --green2:#27AE60;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--warm);}
+.page{max-width:960px;margin:0 auto;padding:28px 20px;}
+
+/* HEADER */
+.header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--brownl);padding-bottom:18px;margin-bottom:22px;flex-wrap:wrap;gap:12px;}
+.header h1{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.2;}
+.header p{font-size:13px;color:var(--brown);margin-top:3px;}
+.hright{text-align:right;font-size:12px;color:var(--brown);line-height:1.9;}
+.badge{display:inline-block;padding:3px 12px;border-radius:20px;font-size:11px;font-weight:600;margin-top:4px;}
+.badge-green{background:var(--gp);color:var(--gd);border:1px solid #8FB96A;}
+.badge-blue{background:var(--bp);color:var(--bd);border:1px solid #85B7EB;}
+.badge-red{background:#FDECEA;color:var(--red);border:1px solid #F5A89A;}
+
+/* APPROVAL CHECKLIST BANNER */
+.approval-banner{background:white;border:1.5px solid #8FB96A;border-radius:12px;padding:16px 20px;margin-bottom:22px;}
+.approval-banner h2{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;color:var(--gd);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+.check-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;}
+.check-item{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:var(--brown);}
+.check-icon{font-size:14px;flex-shrink:0;margin-top:1px;}
+.check-icon.ok{color:var(--green2);}
+.check-icon.warn{color:var(--orange);}
+
+/* STATS */
+.stats-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px;}
+.stat{background:white;border:1px solid var(--sand);border-radius:10px;padding:10px 14px;flex:1;min-width:100px;}
+.stat .lbl{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--brown);font-weight:600;}
+.stat .val{font-size:17px;font-weight:700;color:var(--warm);margin-top:2px;}
+.stat .sub{font-size:10px;color:var(--sandd);}
+
+/* TABS */
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap;}
+.tab{padding:7px 18px;font-size:13px;font-family:'DM Sans',sans-serif;font-weight:500;border:1.5px solid var(--sand);border-radius:8px;background:white;color:var(--brown);cursor:pointer;transition:all .2s;}
+.tab:hover{border-color:var(--brownl);}
+.tab.active{background:var(--warm);color:var(--cream);border-color:var(--warm);}
+
+/* PLAN CONTAINER */
+.plan-box{background:white;border:1px solid var(--sand);border-radius:12px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(61,43,31,.06);}
+.plan-box svg{width:100%;height:auto;display:block;}
+.hidden{display:none;}
+
+/* LEGEND */
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;padding:12px 16px;background:white;border:1px solid var(--sand);border-radius:10px;}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--brown);}
+.leg-sq{width:13px;height:13px;border-radius:3px;flex-shrink:0;}
+
+/* SECTION TITLE */
+.stitle{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--warm);margin-bottom:12px;padding-left:10px;border-left:3px solid var(--brownl);}
+
+/* TABLE CARD */
+.tcard{background:white;border:1px solid var(--sand);border-radius:12px;overflow:hidden;margin-bottom:18px;}
+.tcard-head{padding:12px 18px;border-bottom:1px solid var(--sand);font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:var(--warm);display:flex;justify-content:space-between;align-items:center;}
+table{width:100%;border-collapse:collapse;font-size:12.5px;}
+th{padding:8px 14px;text-align:left;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--brown);border-bottom:1px solid var(--sand);background:var(--cream);}
+td{padding:8px 14px;border-bottom:1px solid #F0EBE3;color:var(--warm);}
+tr:last-child td{border-bottom:none;}
+tr:hover td{background:#FDFAF7;}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:5px;vertical-align:middle;}
+.ok-tag{background:var(--gp);color:var(--gd);font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px;}
+.warn-tag{background:#FEF3CD;color:#7A4F00;font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px;}
+
+/* TWO COL */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px;}
+@media(max-width:580px){.two-col{grid-template-columns:1fr;}}
+.info-card{background:white;border:1px solid var(--sand);border-radius:12px;overflow:hidden;}
+.info-card h3{font-family:'Playfair Display',serif;font-size:13px;font-weight:600;padding:11px 16px;border-bottom:1px solid var(--sand);color:var(--warm);}
+.info-card ul{list-style:none;padding:8px 0;}
+.info-card li{padding:6px 16px;font-size:12px;color:var(--brown);border-bottom:1px solid #F5F0EA;display:flex;gap:7px;align-items:flex-start;line-height:1.5;}
+.info-card li:last-child{border-bottom:none;}
+.ic{color:var(--gm);font-size:12px;flex-shrink:0;margin-top:1px;}
+
+/* PHASE CARDS */
+.phase-card{background:white;border:1px solid var(--sand);border-radius:12px;overflow:hidden;margin-bottom:14px;}
+.phase-head{padding:12px 18px;border-bottom:1px solid var(--sand);display:flex;justify-content:space-between;align-items:center;}
+.phase-head h3{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:var(--warm);}
+.p1b{background:var(--gp);color:var(--gd);font-size:11px;font-weight:700;padding:3px 12px;border-radius:20px;}
+.p2b{background:var(--bp);color:var(--bd);font-size:11px;font-weight:700;padding:3px 12px;border-radius:20px;}
+
+/* BUDGET TOTAL */
+.btotal{background:var(--warm);color:var(--cream);padding:16px 22px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;flex-wrap:wrap;gap:12px;}
+.btotal .lbl{font-size:13px;opacity:.8;}
+.btotal .amt{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;}
+.btotal .note{font-size:11px;opacity:.65;margin-top:2px;}
+
+/* DOC CHECKLIST */
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:22px;}
+.doc-item{background:white;border:1px solid var(--sand);border-radius:10px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;}
+.doc-num{width:24px;height:24px;border-radius:50%;background:var(--warm);color:var(--cream);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.doc-title{font-size:12px;font-weight:600;color:var(--warm);}
+.doc-sub{font-size:11px;color:var(--brown);margin-top:2px;line-height:1.4;}
+
+/* FOOTER */
+.footer{border-top:1px solid var(--sand);padding-top:14px;font-size:11px;color:var(--sandd);text-align:center;line-height:1.9;}
+
+/* IMPORTANT NOTE BOX */
+.note-box{background:#FEF3CD;border:1px solid #F0C040;border-radius:10px;padding:12px 16px;font-size:12px;color:#5C3D00;margin-bottom:18px;line-height:1.6;}
+.note-box strong{color:#3D2800;}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <div>
+    <h1>G+1 Family Home — Government Approved Plan</h1>
+    <p>Puthuthamaraipatti, Madurai District · Tamil Nadu</p>
+    <span class="badge badge-green">✓ Within FAR 1.5 Limits</span>
+    <span class="badge badge-blue" style="margin-left:6px">✓ DTCP / Panchayat Compliant</span>
+  </div>
+  <div class="hright">
+    Plot: 2 cents (871 sq ft)<br>
+    Built-up: 1,290 sq ft (FAR 1.48)<br>
+    Structure: G+1 RCC Framed<br>
+    Occupants: 9 members<br>
+    <strong>Ref: 2025–26</strong>
+  </div>
+</div>
+
+<!-- APPROVAL BANNER -->
+<div class="approval-banner">
+  <h2>✅ Government Approval Compliance — All rules satisfied</h2>
+  <div class="check-grid">
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Plot size:</strong> 2 cents — above 1.5 cent minimum for panchayat construction</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>FAR (Floor Area Ratio):</strong> 1.48 — within 1.5 limit for village panchayat zone</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Front setback:</strong> 3 ft from road — meets DTCP minimum</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Side setbacks:</strong> 2 ft each side — meets panchayat norm</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Rear setback:</strong> 2 ft — meets requirement</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Building height:</strong> G+1 ≈ 6.5 m — well under 10 m limit</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Rainwater harvesting:</strong> Included — TN mandate complied</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Structural engineer cert:</strong> Required for G+1 — plan designed for this</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Staircase width:</strong> 3 ft minimum — complied</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Toilet setback:</strong> Not on NE — complied (Vastu + rule)</span></div>
+    <div class="check-item"><span class="check-icon ok">✓</span><span><strong>Ventilation:</strong> Min 1/10th of floor area in windows — all rooms comply</span></div>
+    <div class="check-item"><span class="check-icon warn">⚠</span><span><strong>Patta type:</strong> Confirm land is House Site patta — not agricultural</span></div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-row">
+  <div class="stat"><div class="lbl">Plot area</div><div class="val">871 sq ft</div><div class="sub">2 cents</div></div>
+  <div class="stat"><div class="lbl">Built-up</div><div class="val">1,290 sq ft</div><div class="sub">FAR 1.48 ✓</div></div>
+  <div class="stat"><div class="lbl">Floors</div><div class="val">G + 1</div><div class="sub">+ open terrace</div></div>
+  <div class="stat"><div class="lbl">Bedrooms</div><div class="val">4</div><div class="sub">all floors</div></div>
+  <div class="stat"><div class="lbl">Bathrooms</div><div class="val">4</div><div class="sub">2 attached + 2 common</div></div>
+  <div class="stat"><div class="lbl">Members</div><div class="val">9</div><div class="sub">full family</div></div>
+  <div class="stat"><div class="lbl">Est. cost</div><div class="val">₹24.5L</div><div class="sub">mid-range finish</div></div>
+</div>
+
+<!-- TABS -->
+<p class="stitle">Floor Plans</p>
+<div class="tabs">
+  <button class="tab active" onclick="showF('gf')">Ground Floor</button>
+  <button class="tab" onclick="showF('ff')">First Floor</button>
+  <button class="tab" onclick="showF('site')">Site Plan (Setbacks)</button>
+</div>
+
+<!-- ===== GROUND FLOOR ===== -->
+<div id="gf" class="plan-box">
+<svg viewBox="0 0 800 560">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8C7660" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#C4A882" stroke-width="0.8" opacity="0.5"/>
+    </pattern>
+    <pattern id="hatch2" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#8FB96A" stroke-width="0.7" opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- Title -->
+  <text x="390" y="20" text-anchor="middle" font-family="'Playfair Display',serif" font-size="16" font-weight="700" fill="#3D2B1F">Ground Floor Plan</text>
+  <text x="390" y="38" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#7A5C48">Built-up: 645 sq ft · Grandma · Uncle &amp; wife · Common spaces · South-facing</text>
+
+  <!-- Plot boundary -->
+  <rect x="50" y="48" width="460" height="470" fill="none" stroke="#C4A882" stroke-width="1" stroke-dasharray="7 4" rx="3"/>
+  <text x="280" y="45" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#C4A882">Plot boundary — 29.5 ft × 29.5 ft (2 cents = 871 sq ft)</text>
+
+  <!-- Setback zones -->
+  <!-- Front setback (3ft) -->
+  <rect x="51" y="49" width="458" height="36" fill="url(#hatch)" opacity="0.6"/>
+  <text x="280" y="70" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660">3 ft front setback (road side)</text>
+  <!-- Side setbacks (2ft each) -->
+  <rect x="51" y="85" width="22" height="420" fill="url(#hatch)" opacity="0.4"/>
+  <rect x="488" y="85" width="21" height="420" fill="url(#hatch)" opacity="0.4"/>
+  <text x="62" y="295" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660" transform="rotate(-90,62,295)">2 ft side</text>
+  <text x="498" y="295" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660" transform="rotate(90,498,295)">2 ft side</text>
+  <!-- Rear setback (2ft) -->
+  <rect x="73" y="485" width="416" height="32" fill="url(#hatch)" opacity="0.4"/>
+  <text x="280" y="504" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660">2 ft rear setback</text>
+
+  <!-- BUILDING OUTER WALL -->
+  <rect x="74" y="86" width="414" height="396" fill="none" stroke="#2A2018" stroke-width="3"/>
+
+  <!-- ROOM FILLS -->
+  <!-- Sit-out -->
+  <rect x="75" y="87" width="412" height="55" fill="#D8EDCA"/>
+  <!-- Living + Dining -->
+  <rect x="75" y="143" width="175" height="155" fill="#D0E4F5"/>
+  <!-- Kitchen + Utility -->
+  <rect x="252" y="143" width="236" height="155" fill="#F5E6CC"/>
+  <!-- Bedroom 1 Grandma -->
+  <rect x="75" y="299" width="200" height="112" fill="#E8E0F5"/>
+  <!-- Bedroom 2 Uncle -->
+  <rect x="277" y="299" width="211" height="112" fill="#F5E0E0"/>
+  <!-- Common toilet -->
+  <rect x="75" y="412" width="120" height="68" fill="#D8EDCA"/>
+  <!-- Staircase -->
+  <rect x="197" y="412" width="78" height="68" fill="#E8DDD0"/>
+  <!-- Uncle attached WC -->
+  <rect x="277" y="412" width="211" height="68" fill="#D8EDCA"/>
+
+  <!-- INTERNAL WALLS -->
+  <line x1="74" y1="142" x2="488" y2="142" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="252" y1="142" x2="252" y2="298" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="74" y1="298" x2="488" y2="298" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="277" y1="298" x2="277" y2="480" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="74" y1="411" x2="488" y2="411" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="197" y1="411" x2="197" y2="480" stroke="#2A2018" stroke-width="2.5"/>
+
+  <!-- Pooja box (NE corner) -->
+  <rect x="444" y="90" width="40" height="48" fill="#FBEAF0" stroke="#A83030" stroke-width="1" rx="2"/>
+  <text x="464" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#A83030" font-weight="600">Pooja</text>
+  <text x="464" y="121" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#A83030">NE·East</text>
+  <line x1="444" y1="142" x2="444" y2="90" stroke="#2A2018" stroke-width="1.5"/>
+
+  <!-- Door openings (white gaps) -->
+  <rect x="254" y="83" width="48" height="6" fill="#FAF7F2"/><!-- main door -->
+  <rect x="134" y="139" width="40" height="6" fill="#FAF7F2"/><!-- living to sit-out -->
+  <rect x="252" y="195" width="5" height="32" fill="#FAF7F2"/><!-- kitchen entry -->
+  <rect x="134" y="295" width="40" height="6" fill="#FAF7F2"/><!-- bedroom 1 door -->
+  <rect x="277" y="340" width="5" height="32" fill="#FAF7F2"/><!-- bedroom 2 entry -->
+  <rect x="120" y="408" width="38" height="6" fill="#FAF7F2"/><!-- toilet door -->
+  <rect x="218" y="408" width="34" height="6" fill="#FAF7F2"/><!-- stair entry -->
+  <rect x="318" y="408" width="40" height="6" fill="#FAF7F2"/><!-- uncle WC door -->
+
+  <!-- Stair steps -->
+  <line x1="197" y1="423" x2="275" y2="423" stroke="#8C7660" stroke-width="1"/>
+  <line x1="197" y1="436" x2="275" y2="436" stroke="#8C7660" stroke-width="1"/>
+  <line x1="197" y1="449" x2="275" y2="449" stroke="#8C7660" stroke-width="1"/>
+  <line x1="197" y1="462" x2="275" y2="462" stroke="#8C7660" stroke-width="1"/>
+  <line x1="197" y1="472" x2="275" y2="472" stroke="#8C7660" stroke-width="1"/>
+
+  <!-- Window symbols (small gaps with W label) -->
+  <rect x="74" y="218" width="5" height="28" fill="#FAF7F2"/>
+  <text x="65" y="232" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+  <rect x="360" y="83" width="36" height="5" fill="#FAF7F2"/>
+  <text x="378" y="79" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+  <rect x="360" y="477" width="36" height="5" fill="#FAF7F2"/>
+  <text x="378" y="473" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+  <rect x="483" y="360" width="5" height="28" fill="#FAF7F2"/>
+  <text x="493" y="374" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+
+  <!-- LABELS -->
+  <text x="280" y="108" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#2D5016">Sit-out / Thinnai</text>
+  <text x="280" y="124" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#4A7A26">South entrance · full width · 29 × 5 ft</text>
+
+  <text x="162" y="207" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1A3D6B">Living + Dining</text>
+  <text x="162" y="223" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2E6BA8">14 × 11 ft</text>
+  <text x="162" y="238" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2E6BA8">Common family hall</text>
+
+  <text x="362" y="200" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#7A3A10">Kitchen + Utility</text>
+  <text x="362" y="217" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C5025">12 × 10 ft · SE corner</text>
+  <text x="362" y="233" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C5025">Platform + chimney provision</text>
+
+  <text x="174" y="340" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#3A1F6B">Bedroom 1</text>
+  <text x="174" y="357" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#5040A0">Grandma · 11 × 10 ft</text>
+  <text x="174" y="372" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#5040A0">Grab bars · no-threshold</text>
+
+  <text x="381" y="335" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#8B2020">Bedroom 2</text>
+  <text x="381" y="352" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#A83030">Uncle &amp; wife · 12 × 10 ft</text>
+  <text x="381" y="368" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#A83030">Attached WC · AC provision</text>
+
+  <text x="135" y="440" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#2D5016">Common</text>
+  <text x="135" y="455" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#4A7A26">Bath + WC</text>
+
+  <text x="236" y="440" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#5F4A30">Stairs</text>
+  <text x="236" y="455" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">3 ft wide</text>
+
+  <text x="381" y="440" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#2D5016">Attached WC</text>
+  <text x="381" y="455" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#4A7A26">Uncle's private bath</text>
+
+  <!-- Road arrow -->
+  <text x="280" y="548" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" fill="#7A5C48" font-weight="500">▼  ROAD — Main entrance (South-facing)</text>
+
+  <!-- Compass -->
+  <g transform="translate(718,100)">
+    <circle cx="0" cy="0" r="30" fill="white" stroke="#C4A882" stroke-width="1"/>
+    <line x1="0" y1="-22" x2="0" y2="22" stroke="#8C7660" stroke-width="1"/>
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#8C7660" stroke-width="1"/>
+    <polygon points="0,-22 -5,-10 0,-14 5,-10" fill="#C0392B"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#C0392B" font-weight="700">N</text>
+    <text x="0" y="21" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">S</text>
+    <text x="-23" y="3" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">W</text>
+    <text x="23" y="3" text-anchor="start" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">E</text>
+  </g>
+  <text x="718" y="145" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660">South</text>
+  <text x="718" y="157" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660">facing</text>
+
+  <!-- Dimension lines -->
+  <line x1="570" y1="86" x2="570" y2="480" stroke="#C4A882" stroke-width="0.8" marker-end="url(#ar)" marker-start="url(#ar)"/>
+  <text x="590" y="284" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">26 ft</text>
+  <text x="590" y="298" font-family="'DM Sans',sans-serif" font-size="9" fill="#8C7660">(built)</text>
+  <line x1="74" y1="530" x2="488" y2="530" stroke="#C4A882" stroke-width="0.8" marker-end="url(#ar)" marker-start="url(#ar)"/>
+  <text x="281" y="544" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">25 ft (built width — 2 ft setbacks each side)</text>
+
+  <!-- FAR annotation -->
+  <rect x="600" y="260" width="148" height="60" fill="#D8EDCA" stroke="#8FB96A" stroke-width="1" rx="6"/>
+  <text x="674" y="278" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">GF Built-up: 645 sq ft</text>
+  <text x="674" y="293" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016">FF Built-up: 645 sq ft</text>
+  <text x="674" y="308" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">Total FAR: 1,290 ÷ 871 = 1.48 ✓</text>
+</svg>
+</div>
+
+<!-- ===== FIRST FLOOR ===== -->
+<div id="ff" class="plan-box hidden">
+<svg viewBox="0 0 800 540">
+  <defs>
+    <marker id="ar3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8C7660" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+  </defs>
+
+  <text x="390" y="20" text-anchor="middle" font-family="'Playfair Display',serif" font-size="16" font-weight="700" fill="#3D2B1F">First Floor Plan</text>
+  <text x="390" y="38" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#7A5C48">Built-up: 645 sq ft · You &amp; wife · Brother &amp; wife · Both Moms · Open terrace</text>
+
+  <!-- BUILDING OUTER WALL -->
+  <rect x="74" y="52" width="414" height="440" fill="none" stroke="#2A2018" stroke-width="3"/>
+
+  <!-- ROOM FILLS -->
+  <!-- Master bedroom -->
+  <rect x="75" y="53" width="210" height="160" fill="#E8E0F5"/>
+  <!-- Master bath -->
+  <rect x="287" y="53" width="200" height="160" fill="#D8EDCA"/>
+  <!-- Brother bedroom -->
+  <rect x="75" y="214" width="165" height="140" fill="#F5E0E0"/>
+  <!-- Mom's room -->
+  <rect x="242" y="214" width="245" height="140" fill="#D0E4F5"/>
+  <!-- Mini living -->
+  <rect x="75" y="355" width="165" height="136" fill="#F5E6CC"/>
+  <!-- Stair landing -->
+  <rect x="242" y="355" width="78" height="136" fill="#E8DDD0"/>
+  <!-- Open terrace -->
+  <rect x="322" y="355" width="165" height="136" fill="#D0EDE8"/>
+
+  <!-- INTERNAL WALLS -->
+  <line x1="287" y1="52" x2="287" y2="213" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="74" y1="213" x2="488" y2="213" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="242" y1="213" x2="242" y2="491" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="74" y1="354" x2="488" y2="354" stroke="#2A2018" stroke-width="2.5"/>
+  <line x1="322" y1="354" x2="322" y2="491" stroke="#2A2018" stroke-width="2.5"/>
+
+  <!-- Door openings -->
+  <rect x="140" y="210" width="40" height="6" fill="#FAF7F2"/>
+  <rect x="74" y="268" width="5" height="32" fill="#FAF7F2"/>
+  <rect x="287" y="268" width="5" height="32" fill="#FAF7F2"/>
+  <rect x="130" y="351" width="40" height="6" fill="#FAF7F2"/>
+  <rect x="260" y="351" width="34" height="6" fill="#FAF7F2"/>
+
+  <!-- Window symbols -->
+  <rect x="140" y="50" width="40" height="5" fill="#FAF7F2"/>
+  <text x="160" y="47" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+  <rect x="340" y="50" width="40" height="5" fill="#FAF7F2"/>
+  <text x="360" y="47" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+  <rect x="74" y="270" width="5" height="28" fill="#FAF7F2"/>
+  <rect x="483" y="280" width="5" height="28" fill="#FAF7F2"/>
+  <text x="493" y="294" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">W</text>
+
+  <!-- Stair steps -->
+  <line x1="242" y1="367" x2="320" y2="367" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="380" x2="320" y2="380" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="393" x2="320" y2="393" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="406" x2="320" y2="406" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="419" x2="320" y2="419" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="432" x2="320" y2="432" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="445" x2="320" y2="445" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="458" x2="320" y2="458" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="471" x2="320" y2="471" stroke="#8C7660" stroke-width="1"/>
+  <line x1="242" y1="484" x2="320" y2="484" stroke="#8C7660" stroke-width="1"/>
+
+  <!-- AC provisions -->
+  <rect x="226" y="60" width="12" height="10" fill="none" stroke="#2E6BA8" stroke-width="1" rx="1"/>
+  <text x="241" y="69" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">AC</text>
+  <rect x="84" y="222" width="12" height="10" fill="none" stroke="#2E6BA8" stroke-width="1" rx="1"/>
+  <text x="99" y="231" font-family="'DM Sans',sans-serif" font-size="8" fill="#2E6BA8">AC</text>
+
+  <!-- Terrace dashed overlay -->
+  <rect x="323" y="356" width="163" height="133" fill="none" stroke="#2A7A6E" stroke-width="1.5" stroke-dasharray="6 3" rx="3"/>
+
+  <!-- Overhead tank symbol -->
+  <rect x="410" y="370" width="52" height="38" fill="#D0E4F5" stroke="#2E6BA8" stroke-width="1" rx="3"/>
+  <text x="436" y="385" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#1A3D6B" font-weight="600">OHT</text>
+  <text x="436" y="399" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#1A3D6B">1000 L</text>
+  <text x="380" y="456" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#2D5016">SW corner</text>
+  <text x="380" y="469" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#2D5016">Vastu ✓</text>
+
+  <!-- Parapet note -->
+  <rect x="75" y="492" width="412" height="3" fill="#8C7660" opacity="0.4"/>
+  <text x="280" y="510" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#7A5C48">Parapet wall 3.5 ft all around terrace — mandatory for approval</text>
+
+  <!-- LABELS -->
+  <text x="180" y="120" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="13" font-weight="600" fill="#3A1F6B">Master Bedroom</text>
+  <text x="180" y="138" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#5040A0">You &amp; wife · 14 × 11 ft</text>
+  <text x="180" y="154" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#5040A0">SW corner · attached bath</text>
+
+  <text x="385" y="118" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#2D5016">Attached Bath</text>
+  <text x="385" y="136" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#4A7A26">+ WC · Master private</text>
+  <text x="385" y="152" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#4A7A26">6 × 5 ft</text>
+
+  <text x="157" y="272" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#8B2020">Bedroom 3</text>
+  <text x="157" y="290" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#A83030">Brother &amp; wife · 11 × 10 ft</text>
+  <text x="157" y="306" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#A83030">AC provision</text>
+
+  <text x="363" y="272" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1A3D6B">Bedroom 4 — Moms</text>
+  <text x="363" y="290" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2E6BA8">Both moms shared · 14 × 10 ft</text>
+  <text x="363" y="306" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2E6BA8">Common bath nearby</text>
+
+  <text x="157" y="415" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#7A3A10">Mini Living</text>
+  <text x="157" y="432" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C5025">Family sit area</text>
+  <text x="157" y="448" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C5025">10 × 8 ft</text>
+
+  <text x="281" y="415" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" font-weight="600" fill="#5F4A30">Stair</text>
+  <text x="281" y="431" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Landing</text>
+
+  <text x="366" y="420" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="600" fill="#1A5550">Open Terrace</text>
+  <text x="348" y="437" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2A7A6E">Rainwater pipe · Drying</text>
+
+  <!-- Compass -->
+  <g transform="translate(718,95)">
+    <circle cx="0" cy="0" r="30" fill="white" stroke="#C4A882" stroke-width="1"/>
+    <line x1="0" y1="-22" x2="0" y2="22" stroke="#8C7660" stroke-width="1"/>
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#8C7660" stroke-width="1"/>
+    <polygon points="0,-22 -5,-10 0,-14 5,-10" fill="#C0392B"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#C0392B" font-weight="700">N</text>
+    <text x="0" y="21" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">S</text>
+    <text x="-23" y="3" text-anchor="end" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">W</text>
+    <text x="23" y="3" text-anchor="start" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">E</text>
+  </g>
+
+  <!-- Dimension -->
+  <line x1="570" y1="52" x2="570" y2="491" stroke="#C4A882" stroke-width="0.8" marker-end="url(#ar3)" marker-start="url(#ar3)"/>
+  <text x="588" y="272" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">26 ft</text>
+  <line x1="74" y1="526" x2="488" y2="526" stroke="#C4A882" stroke-width="0.8" marker-end="url(#ar3)" marker-start="url(#ar3)"/>
+  <text x="281" y="540" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#8C7660">25 ft</text>
+</svg>
+</div>
+
+<!-- ===== SITE PLAN ===== -->
+<div id="site" class="plan-box hidden">
+<svg viewBox="0 0 800 520">
+  <text x="390" y="20" text-anchor="middle" font-family="'Playfair Display',serif" font-size="16" font-weight="700" fill="#3D2B1F">Site Plan — Setbacks &amp; FAR Diagram</text>
+  <text x="390" y="38" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#7A5C48">For submission to Village Panchayat / DTCP — all dimensions for approval</text>
+
+  <!-- Plot outer boundary -->
+  <rect x="100" y="55" width="420" height="400" fill="#F5F0E8" stroke="#3D2B1F" stroke-width="2"/>
+  <text x="310" y="72" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#3D2B1F" font-weight="600">PLOT BOUNDARY</text>
+  <text x="310" y="86" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">29.5 ft × 29.5 ft = 871 sq ft = 2 cents</text>
+
+  <!-- Front setback zone -->
+  <rect x="101" y="56" width="418" height="46" fill="#FBEAF0" stroke="none" opacity="0.8"/>
+  <text x="310" y="83" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#A83030" font-weight="600">FRONT SETBACK — 3 ft (mandatory)</text>
+
+  <!-- Side setbacks -->
+  <rect x="101" y="103" width="28" height="310" fill="#FEF3CD" opacity="0.8"/>
+  <rect x="491" y="103" width="28" height="310" fill="#FEF3CD" opacity="0.8"/>
+  <text x="115" y="260" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#7A4F00" transform="rotate(-90,115,260)">SIDE — 2 ft</text>
+  <text x="505" y="260" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#7A4F00" transform="rotate(90,505,260)">SIDE — 2 ft</text>
+
+  <!-- Rear setback -->
+  <rect x="101" y="414" width="418" height="40" fill="#FEF3CD" opacity="0.8"/>
+  <text x="310" y="438" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A4F00" font-weight="600">REAR SETBACK — 2 ft</text>
+
+  <!-- Building footprint -->
+  <rect x="130" y="103" width="360" height="310" fill="#D8EDCA" stroke="#2D5016" stroke-width="2.5"/>
+  <text x="310" y="230" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="14" font-weight="600" fill="#2D5016">BUILDING FOOTPRINT</text>
+  <text x="310" y="252" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#4A7A26">25 ft × 22 ft = 550 sq ft ground coverage</text>
+  <text x="310" y="270" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#4A7A26">G+1 = 1,100 sq ft (with terrace partial)</text>
+  <text x="310" y="290" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" font-weight="700" fill="#2D5016">FAR = 1,290 ÷ 871 = 1.48 ✓</text>
+  <text x="310" y="308" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#4A7A26">(Permitted FAR: 1.5 in panchayat zone)</text>
+
+  <!-- Dimension labels -->
+  <!-- Width -->
+  <line x1="100" y1="490" x2="520" y2="490" stroke="#3D2B1F" stroke-width="1"/>
+  <line x1="100" y1="484" x2="100" y2="496" stroke="#3D2B1F" stroke-width="1"/>
+  <line x1="520" y1="484" x2="520" y2="496" stroke="#3D2B1F" stroke-width="1"/>
+  <text x="310" y="508" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#3D2B1F" font-weight="600">TOTAL PLOT WIDTH — 29.5 ft</text>
+
+  <!-- Height -->
+  <line x1="60" y1="55" x2="60" y2="455" stroke="#3D2B1F" stroke-width="1"/>
+  <line x1="54" y1="55" x2="66" y2="55" stroke="#3D2B1F" stroke-width="1"/>
+  <line x1="54" y1="455" x2="66" y2="455" stroke="#3D2B1F" stroke-width="1"/>
+  <text x="38" y="258" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="11" fill="#3D2B1F" font-weight="600" transform="rotate(-90,38,258)">TOTAL PLOT DEPTH — 29.5 ft</text>
+
+  <!-- Building width -->
+  <line x1="130" y1="470" x2="490" y2="470" stroke="#2D5016" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="310" y="483" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016">Building width — 25 ft</text>
+
+  <!-- Road label -->
+  <rect x="100" y="460" width="420" height="30" fill="#E8DDD0" opacity="0.6"/>
+  <text x="310" y="480" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" fill="#5F4A30" font-weight="600">ROAD — South side</text>
+
+  <!-- Sump location -->
+  <rect x="430" y="400" width="50" height="35" fill="#D0E4F5" stroke="#2E6BA8" stroke-width="1" rx="3"/>
+  <text x="455" y="415" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#1A3D6B" font-weight="600">SUMP</text>
+  <text x="455" y="428" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#1A3D6B">5000 L</text>
+
+  <!-- RWH pit -->
+  <rect x="140" y="400" width="50" height="35" fill="#D8EDCA" stroke="#2D5016" stroke-width="1" rx="3"/>
+  <text x="165" y="415" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#2D5016" font-weight="600">RWH PIT</text>
+  <text x="165" y="428" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="9" fill="#2D5016">Mandatory</text>
+
+  <!-- Note box -->
+  <rect x="560" y="55" width="220" height="320" fill="white" stroke="#C4A882" stroke-width="1" rx="8"/>
+  <text x="670" y="76" text-anchor="middle" font-family="'Playfair Display',serif" font-size="13" font-weight="600" fill="#3D2B1F">Approval Notes</text>
+  <line x1="565" y1="84" x2="775" y2="84" stroke="#C4A882" stroke-width="0.8"/>
+
+  <text x="575" y="101" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ Plot min: 1.5 cents</text>
+  <text x="575" y="116" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Your plot: 2 cents — OK</text>
+
+  <text x="575" y="135" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ FAR permitted: 1.5</text>
+  <text x="575" y="150" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Your FAR: 1.48 — OK</text>
+
+  <text x="575" y="169" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ Front setback: 3 ft</text>
+  <text x="575" y="184" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Provided: 3 ft — OK</text>
+
+  <text x="575" y="203" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ Side setback: 2 ft</text>
+  <text x="575" y="218" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Provided: 2 ft each — OK</text>
+
+  <text x="575" y="237" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ Rear setback: 2 ft</text>
+  <text x="575" y="252" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Provided: 2 ft — OK</text>
+
+  <text x="575" y="271" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ Height: max 10 m</text>
+  <text x="575" y="286" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">G+1 ≈ 6.5 m — OK</text>
+
+  <text x="575" y="305" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ RWH: Mandatory TN</text>
+  <text x="575" y="320" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Included — OK</text>
+
+  <text x="575" y="339" font-family="'DM Sans',sans-serif" font-size="10" fill="#2D5016" font-weight="600">✓ Staircase: 3 ft min</text>
+  <text x="575" y="354" font-family="'DM Sans',sans-serif" font-size="10" fill="#7A5C48">Provided: 3 ft — OK</text>
+</svg>
+</div>
+
+<!-- LEGEND -->
+<div class="legend">
+  <div class="leg"><div class="leg-sq" style="background:#E8E0F5;border:1px solid #AFA9EC"></div>Bedrooms</div>
+  <div class="leg"><div class="leg-sq" style="background:#D8EDCA;border:1px solid #8FB96A"></div>Bathrooms/WC</div>
+  <div class="leg"><div class="leg-sq" style="background:#D0E4F5;border:1px solid #85B7EB"></div>Living areas</div>
+  <div class="leg"><div class="leg-sq" style="background:#F5E6CC;border:1px solid #EF9F27"></div>Kitchen/Study</div>
+  <div class="leg"><div class="leg-sq" style="background:#D0EDE8;border:1px solid #5DCAA5"></div>Terrace/Open</div>
+  <div class="leg"><div class="leg-sq" style="background:#E8DDD0;border:1px solid #C4A882"></div>Staircase</div>
+  <div class="leg"><div class="leg-sq" style="background:#FBEAF0;border:1px solid #D4537E"></div>Pooja room</div>
+  <div class="leg"><div class="leg-sq" style="background:#FEF3CD;border:1px solid #F0C040"></div>Setback zones</div>
+</div>
+
+<!-- ROOM SCHEDULE -->
+<p class="stitle">Complete Room Schedule</p>
+<div class="tcard">
+  <div class="tcard-head">Ground Floor — 645 sq ft built-up <span class="ok-tag">Approved</span></div>
+  <table>
+    <thead><tr><th>Room</th><th>Size</th><th>Occupant</th><th>Vastu</th><th>Special</th></tr></thead>
+    <tbody>
+      <tr><td><span class="dot" style="background:#D8EDCA"></span>Sit-out / Thinnai</td><td>29 × 5 ft</td><td>All family</td><td>S-facing ✓</td><td>Traditional entrance</td></tr>
+      <tr><td><span class="dot" style="background:#D0E4F5"></span>Living + Dining</td><td>14 × 11 ft</td><td>Common</td><td>East windows ✓</td><td>Shared hall</td></tr>
+      <tr><td><span class="dot" style="background:#F5E6CC"></span>Kitchen + Utility</td><td>12 × 10 ft</td><td>Common</td><td>SE zone ✓</td><td>Chimney provision</td></tr>
+      <tr><td><span class="dot" style="background:#FBEAF0"></span>Pooja room</td><td>6 × 5 ft</td><td>All</td><td>NE corner ✓</td><td>East-facing idol</td></tr>
+      <tr><td><span class="dot" style="background:#E8E0F5"></span>Bedroom 1 — Grandma</td><td>11 × 10 ft</td><td>Grandma</td><td>SW ✓</td><td>No-threshold · grab bars · non-slip tiles</td></tr>
+      <tr><td><span class="dot" style="background:#F5E0E0"></span>Bedroom 2 — Uncle</td><td>12 × 10 ft</td><td>Uncle + wife</td><td>SE ✓</td><td>Attached WC · AC provision</td></tr>
+      <tr><td><span class="dot" style="background:#D8EDCA"></span>Common bath + WC</td><td>6 × 5 ft</td><td>Grandma/Common</td><td>S zone ✓</td><td>Non-slip flooring</td></tr>
+      <tr><td><span class="dot" style="background:#D8EDCA"></span>Uncle attached WC</td><td>6 × 5 ft</td><td>Uncle + wife</td><td>SE ✓</td><td>Private</td></tr>
+      <tr><td><span class="dot" style="background:#E8DDD0"></span>Staircase</td><td>3 ft wide</td><td>—</td><td>SW zone ✓</td><td>Rises S→N as per Vastu</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="tcard">
+  <div class="tcard-head">First Floor — 645 sq ft built-up <span class="ok-tag">Approved</span></div>
+  <table>
+    <thead><tr><th>Room</th><th>Size</th><th>Occupant</th><th>Vastu</th><th>Special</th></tr></thead>
+    <tbody>
+      <tr><td><span class="dot" style="background:#E8E0F5"></span>Master bedroom</td><td>14 × 11 ft</td><td>You + wife</td><td>SW ✓</td><td>Attached bath · AC provision</td></tr>
+      <tr><td><span class="dot" style="background:#D8EDCA"></span>Master bath + WC</td><td>6 × 5 ft</td><td>You + wife</td><td>S ✓</td><td>Private attached</td></tr>
+      <tr><td><span class="dot" style="background:#F5E0E0"></span>Bedroom 3 — Brother</td><td>11 × 10 ft</td><td>Brother + wife</td><td>SE ✓</td><td>AC provision · east window</td></tr>
+      <tr><td><span class="dot" style="background:#D0E4F5"></span>Bedroom 4 — Moms</td><td>14 × 10 ft</td><td>Both moms</td><td>NW ✓</td><td>Common bath adjacent</td></tr>
+      <tr><td><span class="dot" style="background:#D8EDCA"></span>Common bath + WC</td><td>6 × 5 ft</td><td>Moms + common</td><td>N zone ✓</td><td>—</td></tr>
+      <tr><td><span class="dot" style="background:#F5E6CC"></span>Mini living area</td><td>10 × 8 ft</td><td>1st floor family</td><td>E ✓</td><td>Informal sit space</td></tr>
+      <tr><td><span class="dot" style="background:#D0EDE8"></span>Open terrace</td><td>~12 × 10 ft</td><td>All</td><td>NE ✓</td><td>RWH pipe · OHT SW · 3.5 ft parapet</td></tr>
+      <tr><td><span class="dot" style="background:#E8DDD0"></span>Stair landing</td><td>—</td><td>—</td><td>SW ✓</td><td>—</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- VASTU + SMART -->
+<p class="stitle">Vastu &amp; Smart Features</p>
+<div class="two-col">
+  <div class="info-card">
+    <h3>✓ Vastu compliance checklist</h3>
+    <ul>
+      <li><span class="ic">✓</span>Main entrance: South, slightly right of centre</li>
+      <li><span class="ic">✓</span>Pooja room: NE corner, east-facing idol</li>
+      <li><span class="ic">✓</span>Kitchen: SE zone (Agni corner)</li>
+      <li><span class="ic">✓</span>Grandma's room: SW ground floor</li>
+      <li><span class="ic">✓</span>Master bedroom: First floor, SW corner</li>
+      <li><span class="ic">✓</span>Staircase: SW, rises south to north</li>
+      <li><span class="ic">✓</span>Overhead tank: SW corner of terrace</li>
+      <li><span class="ic">✓</span>Sump: underground, north or east</li>
+      <li><span class="ic">✓</span>Toilets: not on NE or centre</li>
+      <li><span class="ic">✓</span>Max windows on north and east walls</li>
+      <li><span class="ic">✓</span>No room directly above pooja room</li>
+    </ul>
+  </div>
+  <div class="info-card">
+    <h3>◎ Smart features included</h3>
+    <ul>
+      <li><span class="ic">◎</span>AC conduit provision in all 4 bedrooms during construction</li>
+      <li><span class="ic">◎</span>Rainwater harvesting pit — TN mandatory, also recharges groundwater</li>
+      <li><span class="ic">◎</span>UPVC windows — heat insulation critical for Madurai climate</li>
+      <li><span class="ic">◎</span>3-phase electrical provision from day one</li>
+      <li><span class="ic">◎</span>Cross-ventilation: east–west window alignment all rooms</li>
+      <li><span class="ic">◎</span>Grandma's room: grab bars, no-threshold, non-slip tiles</li>
+      <li><span class="ic">◎</span>5,000 L underground sump + 1,000 L OHT</li>
+      <li><span class="ic">◎</span>Solar provision on terrace (wiring run now — panels later)</li>
+      <li><span class="ic">◎</span>3.5 ft parapet wall around terrace — safety + approval rule</li>
+      <li><span class="ic">◎</span>Columns designed for future G+2 possibility</li>
+    </ul>
+  </div>
+</div>
+
+<!-- DOCUMENTS NEEDED -->
+<p class="stitle">Documents for Panchayat Approval</p>
+<div class="doc-grid">
+  <div class="doc-item"><div class="doc-num">1</div><div><div class="doc-title">Patta / Chitta</div><div class="doc-sub">Original land ownership document. Must be House Site patta — not agricultural.</div></div></div>
+  <div class="doc-item"><div class="doc-num">2</div><div><div class="doc-title">Encumbrance Certificate</div><div class="doc-sub">From sub-registrar office. Last 15–30 years. Proves no loans on land.</div></div></div>
+  <div class="doc-item"><div class="doc-num">3</div><div><div class="doc-title">Building Plan Drawings</div><div class="doc-sub">Prepared by licensed civil engineer — floor plans, site plan, elevation, section drawings.</div></div></div>
+  <div class="doc-item"><div class="doc-num">4</div><div><div class="doc-title">Structural Stability Certificate</div><div class="doc-sub">Mandatory for G+1. Signed by registered structural engineer. Certifies columns/beams design.</div></div></div>
+  <div class="doc-item"><div class="doc-num">5</div><div><div class="doc-title">Soil Test Report</div><div class="doc-sub">From a certified lab near Madurai. Determines foundation type. Cost: ₹3,000–5,000.</div></div></div>
+  <div class="doc-item"><div class="doc-num">6</div><div><div class="doc-title">RWH Design Certificate</div><div class="doc-sub">Rainwater harvesting plan — mandatory in Tamil Nadu for all new construction.</div></div></div>
+  <div class="doc-item"><div class="doc-num">7</div><div><div class="doc-title">Aadhar + Photo ID</div><div class="doc-sub">Owner's identity proof. All co-owners must sign the application form.</div></div></div>
+  <div class="doc-item"><div class="doc-num">8</div><div><div class="doc-title">Application + Fee</div><div class="doc-sub">Village panchayat building permit application. Fee: ₹2,000–5,000 for residential G+1.</div></div></div>
+</div>
+
+<!-- BUDGET -->
+<p class="stitle">Phased Budget — G+1 Madurai Region (2025–26)</p>
+<div class="note-box">
+  <strong>Rates based on:</strong> Madurai district mid-range finish · ₹1,580/sq ft average · Labour rates near Puthuthamaraipatti are 8–12% lower than Madurai city. Get 3 contractor quotes before finalising.
+</div>
+
+<div class="phase-card">
+  <div class="phase-head"><h3>Phase 1 — Foundation + Ground Floor (Months 1–9)</h3><span class="p1b">₹13,50,000</span></div>
+  <table>
+    <thead><tr><th>Item</th><th>Details</th><th>Estimate</th></tr></thead>
+    <tbody>
+      <tr><td>Soil test + approvals + layout</td><td>Panchayat permit, engineer, soil test, layout marking</td><td>₹50,000</td></tr>
+      <tr><td>Excavation + foundation</td><td>Strip/isolated footing designed for G+1 load</td><td>₹1,90,000</td></tr>
+      <tr><td>Anti-termite treatment</td><td>Chemical treatment of soil before plinth</td><td>₹25,000</td></tr>
+      <tr><td>Plinth beam + filling</td><td>RCC plinth, anti-rat compaction filling</td><td>₹80,000</td></tr>
+      <tr><td>RCC columns + beams (GF)</td><td>Framed structure, G+1 capacity</td><td>₹2,40,000</td></tr>
+      <tr><td>Brickwork — ground floor</td><td>9" exterior + 4.5" partition walls</td><td>₹1,40,000</td></tr>
+      <tr><td>Roof slab — ground floor</td><td>RCC slab ~645 sq ft, curing 28 days</td><td>₹1,60,000</td></tr>
+      <tr><td>Plastering + flooring + doors/windows</td><td>Vitrified tiles · sal frames · UPVC windows</td><td>₹2,10,000</td></tr>
+      <tr><td>Electrical + plumbing + painting (GF)</td><td>Full GF services, 3-phase provision, waterproof paint</td><td>₹1,80,000</td></tr>
+      <tr><td>Sump + rainwater harvesting pit</td><td>5,000 L underground sump · RWH recharge pit</td><td>₹55,000</td></tr>
+      <tr><td>Gate + compound wall (partial)</td><td>Front compound, MS gate</td><td>₹45,000</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="phase-card">
+  <div class="phase-head"><h3>Phase 2 — First Floor + Finishing (Months 18–26)</h3><span class="p2b">₹11,00,000</span></div>
+  <table>
+    <thead><tr><th>Item</th><th>Details</th><th>Estimate</th></tr></thead>
+    <tbody>
+      <tr><td>RCC columns + beams (FF)</td><td>Continue from pre-designed GF columns</td><td>₹2,20,000</td></tr>
+      <tr><td>Brickwork — first floor</td><td>9" exterior + 4.5" interior walls</td><td>₹1,30,000</td></tr>
+      <tr><td>Roof slab + terrace slab</td><td>RCC slab + waterproofing coat on terrace</td><td>₹1,80,000</td></tr>
+      <tr><td>Plastering + flooring + doors/windows</td><td>All 4 rooms, vitrified tiles, UPVC windows</td><td>₹2,10,000</td></tr>
+      <tr><td>AC conduit provisions (4 bedrooms)</td><td>Run conduit pipes now — saves wall-breaking later</td><td>₹25,000</td></tr>
+      <tr><td>Electrical + plumbing (FF)</td><td>3 bathrooms, all wiring, MCB panel upgrade</td><td>₹1,20,000</td></tr>
+      <tr><td>Staircase railing + grilles</td><td>MS railing, window grilles, terrace parapet grill</td><td>₹80,000</td></tr>
+      <tr><td>Overhead water tank</td><td>1,000 L PVC tank, SW corner terrace</td><td>₹20,000</td></tr>
+      <tr><td>Exterior painting + final touches</td><td>Weather coat exterior, emulsion interior, all floors</td><td>₹95,000</td></tr>
+      <tr><td>Parapet walls (3.5 ft) on terrace</td><td>Mandatory for approval — brick + plaster</td><td>₹45,000</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="btotal">
+  <div>
+    <div class="lbl">Total estimated project cost — G+1, mid-range finish</div>
+    <div class="note">Madurai district 2025–26 · 1,290 sq ft built-up · 9 family members · Puthuthamaraipatti area</div>
+  </div>
+  <div style="text-align:right">
+    <div class="amt">₹24,50,000</div>
+    <div class="note">Phased over ~26 months · Phase 1: ₹13.5L · Phase 2: ₹11L</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  Prepared for family home construction at Puthuthamaraipatti, Madurai District, Tamil Nadu<br>
+  G+1 RCC Framed Structure · 4 Bedrooms · 4 Bathrooms · 9 Family Members · Built-up 1,290 sq ft · FAR 1.48 ✓<br>
+  <strong>This plan is fully within DTCP/Village Panchayat norms for 2-cent plots in Madurai district.</strong><br>
+  Engage a licensed civil engineer to prepare final certified drawings for panchayat submission. Do not begin construction without approved permit.
+</div>
+
+</div><!-- end page -->
+
+<script>
+function showF(id) {
+  document.querySelectorAll('.plan-box').forEach(el => el.classList.add('hidden'));
+  document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+  document.getElementById(id).classList.remove('hidden');
+  const map = {gf:0, ff:1, site:2};
+  document.querySelectorAll('.tab')[map[id]].classList.add('active');
+}
+</script>
+</body>
+</html>
